@@ -10,7 +10,7 @@ intents.message_content = True
 bot = commands.Bot(command_prefix="!", intents=intents)
 tiempo_inicio = None
 
-ID_CANAL = Enter your server ID here
+ID_CANAL = 1420963713120337965
 
 @tasks.loop(minutes=5)
 async def reporte_automatico():
