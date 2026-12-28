@@ -34,7 +34,7 @@ async def reporte_automatico():
     if canal and tiempo_inicio is not None:
         segundos = int(time.time() - tiempo_inicio)
         tiempo = str(datetime.timedelta(seconds=segundos))
-        await canal.send(f"Llevo encendido: **{tiempo}**")
+        await canal.send(f"activo desde hace: **{tiempo}**")
 
 @bot.event
 async def on_ready():
