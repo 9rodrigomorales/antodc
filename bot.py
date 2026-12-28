@@ -50,7 +50,7 @@ async def on_ready():
 async def uptime(ctx):
     segundos = int(time.time() - tiempo_inicio)
     tiempo = str(datetime.timedelta(seconds=segundos))
-    await ctx.send(f"Llevo encendido: **{tiempo}**")
+    await ctx.send(f"activo desde hace: **{tiempo}**")
 
 keep_alive()
 bot.run(os.environ['TOKEN'])
