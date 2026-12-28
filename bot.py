@@ -65,6 +65,7 @@ async def uptime(ctx):
     await ctx.send(f"Llevo encendido: **{tiempo}**")
 
 keep_alive()
-bot.run(os.environ['TOKEN'])
+client.run(os.environ['TOKEN'])
+
 
 
