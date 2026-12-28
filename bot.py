@@ -36,4 +36,4 @@ async def uptime(ctx):
     tiempo = str(datetime.timedelta(seconds=segundos))
     await ctx.send(f"Llevo encendido: **{tiempo}**")
 
-bot.run("Put your token here")
+bot.run('TOKEN')
